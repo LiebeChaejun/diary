@@ -8,7 +8,7 @@ interface Props {
   onSave: (data: { title: string; content: string; emotion: Emotion }) => void;
 }
 
-export function DairyForm({ isOpen, onClose, onSave }: Props) {
+export function DiaryForm({ isOpen, onClose, onSave }: Props) {
   const [title, setTitle] = useState("");
   const [content, setContent] = useState("");
   const [emotion, setEmotion] = useState<Emotion | null>(null);
