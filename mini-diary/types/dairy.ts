@@ -1,4 +1,4 @@
-export type Emotion = "joy" | "sad" | "surprised" | "neutral" | "etc";
+export type Emotion = "joy" | "sad" | "surprised" | "angry" | "neutral" | "etc";
 
 export interface Diary {
   id: string;
