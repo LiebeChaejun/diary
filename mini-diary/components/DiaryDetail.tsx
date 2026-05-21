@@ -30,7 +30,9 @@ export function DiaryDetail({ diary, onClose }: Props) {
       <div className="modal" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
           <span>{diary.title}</span>
-          <button onClick={onClose}>X</button>
+          <button className="close-btn" onClick={onClose}>
+            X
+          </button>
         </div>
         <div className="detail-emotion">
           <span className="detail-emoji">{emo.emoji}</span>

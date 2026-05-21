@@ -97,7 +97,9 @@ export function DiaryForm({ isOpen, onClose, onSave }: Props) {
           <button className="btn-cancel" onClick={onClose}>
             취소
           </button>
-          <button onClick={handleSave}>저장</button>
+          <button className="btn-save" onClick={handleSave}>
+            저장
+          </button>
         </div>
       </div>
     </div>

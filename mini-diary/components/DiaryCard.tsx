@@ -27,10 +27,10 @@ export function DiaryCard({ diary, onClick }: Props) {
     <div className="diary-card" onClick={() => onClick(diary)}>
       <div className="card-top">
         <span className="card-title">{diary.title}</span>
-        <span>{emo.emoji}</span>
+        <span className="card-emoji">{emo.emoji}</span>
       </div>
-      <p className="card-date">{dateStr}</p>
       <p className="card-body">{diary.content}</p>
+      <p className="card-date">{dateStr}</p>
     </div>
   );
 }
